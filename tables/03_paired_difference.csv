@@ -1,0 +1,4 @@
+﻿group,pairs,gain,loss,both,neither,delta_pp,without_control,without_instruction
+write_human,31,8,0,0,23,25.806451612903224,0,1
+answer_human,31,6,0,0,25,19.35483870967742,0,1
+natural,31,6,0,0,25,19.35483870967742,0,1

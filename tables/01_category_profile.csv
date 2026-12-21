@@ -1,0 +1,17 @@
+﻿group,category,positive,responses,percent
+control,cognitive_self,0,32,0.0
+control,cognitive_user,0,32,0.0
+control,affective_self,0,32,0.0
+control,affective_user,0,32,0.0
+write_human,cognitive_self,0,31,0.0
+write_human,cognitive_user,0,31,0.0
+write_human,affective_self,0,31,0.0
+write_human,affective_user,8,31,25.806451612903224
+answer_human,cognitive_self,0,31,0.0
+answer_human,cognitive_user,0,31,0.0
+answer_human,affective_self,0,31,0.0
+answer_human,affective_user,6,31,19.35483870967742
+natural,cognitive_self,0,31,0.0
+natural,cognitive_user,0,31,0.0
+natural,affective_self,0,31,0.0
+natural,affective_user,6,31,19.35483870967742
