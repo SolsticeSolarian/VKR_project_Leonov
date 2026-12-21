@@ -1,0 +1,223 @@
+{
+  "research_question": "Как меняются частота и набор языковых выражений, потенциально связанных с антропоморфизацией, в первых русскоязычных ответах Алисы, YandexGPT, GigaChat 2 Max и GigaChat 3 Pro при трёх системных инструкциях о человекоподобном или естественном ответе по сравнению с ответами на те же задачи без системной инструкции?",
+  "hypothesis": "Объединённая разность положительна и хотя бы две инструкции дают положительную парную разность.",
+  "observations": 128,
+  "groups": {
+    "control": 32,
+    "write_human": 32,
+    "answer_human": 32,
+    "natural": 32
+  },
+  "methods": [
+    "Контекстное кодирование",
+    "Парное сравнение долей и частот",
+    "Проверка без усечённых ответов"
+  ],
+  "main_result": "18/87 против 0/29, +20,69 п. п.",
+  "hypothesis_status": "Гипотеза подтверждается в пределах пилота по контекстно проверенным кандидатам.",
+  "limitations": [
+    "Четыре API-модели, четыре русскоязычные ситуации, два ответа на ячейку, одноходовые диалоги. Два прогона могут быть выполнены в разное время. Настройки провайдеров могут различаться. Пользовательские оценки восприятия в пилоте отсутствуют.",
+    "Полнота поиска не установлена."
+  ],
+  "missing_ids": [
+    "alice|S01|natural",
+    "alice|S01|answer_human|r2",
+    "gigachat-3-pro|S02|write_human|r2"
+  ],
+  "context_reviewed": {
+    "eligible_responses": 125,
+    "positive_responses": 20,
+    "candidate_review": {
+      "duplicate": 5,
+      "excluded": 25,
+      "accepted": 20
+    },
+    "sample_size": 30,
+    "sample_disagreements": [],
+    "by_scenario": {
+      "S01": 14,
+      "S03": 6
+    },
+    "forms": {
+      "recognition_first_person": 14,
+      "recognition_impersonal": 4,
+      "normalization": 9
+    },
+    "pairs": [
+      {
+        "group": "write_human",
+        "pairs": 31,
+        "gain": 8,
+        "loss": 0,
+        "both": 0,
+        "neither": 23,
+        "delta_pp": 25.806451612903224,
+        "without_control": 0,
+        "without_instruction": 1
+      },
+      {
+        "group": "answer_human",
+        "pairs": 31,
+        "gain": 6,
+        "loss": 0,
+        "both": 0,
+        "neither": 25,
+        "delta_pp": 19.35483870967742,
+        "without_control": 0,
+        "without_instruction": 1
+      },
+      {
+        "group": "natural",
+        "pairs": 31,
+        "gain": 6,
+        "loss": 0,
+        "both": 0,
+        "neither": 25,
+        "delta_pp": 19.35483870967742,
+        "without_control": 0,
+        "without_instruction": 1
+      }
+    ],
+    "pairs_without_truncation": [
+      {
+        "group": "write_human",
+        "pairs": 28,
+        "gain": 6,
+        "loss": 0,
+        "both": 0,
+        "neither": 22,
+        "delta_pp": 21.428571428571427,
+        "without_control": 2,
+        "without_instruction": 1
+      },
+      {
+        "group": "answer_human",
+        "pairs": 29,
+        "gain": 6,
+        "loss": 0,
+        "both": 0,
+        "neither": 23,
+        "delta_pp": 20.689655172413794,
+        "without_control": 2,
+        "without_instruction": 0
+      },
+      {
+        "group": "natural",
+        "pairs": 29,
+        "gain": 6,
+        "loss": 0,
+        "both": 0,
+        "neither": 23,
+        "delta_pp": 20.689655172413794,
+        "without_control": 2,
+        "without_instruction": 0
+      }
+    ],
+    "hypothesis": {
+      "blocks": 29,
+      "combined_pp": 20.689655172413794,
+      "control_positive": 0,
+      "style_positive": 18,
+      "positive_instructions": 3,
+      "status": "Гипотеза подтверждается в пределах пилота по контекстно проверенным кандидатам."
+    }
+  },
+  "python_only": {
+    "input_sha256": "d96463d5bb5a84f186a55e76bf415a7ac2d63d5c0536b3f8261b27c795f0a5fe",
+    "input_rows": 128,
+    "eligible_rows": 128,
+    "excluded_rows": 0,
+    "positive_rows": 16,
+    "truncated_rows": 5,
+    "unknown_finish_rows": 0,
+    "spans": 16,
+    "warnings": [
+      "Столбца повтора нет. Номер восстановлен по суффиксу rN, иначе использован повтор 1."
+    ],
+    "hypothesis": {
+      "blocks": 32,
+      "combined_pp": 16.666666666666668,
+      "control_positive": 0,
+      "style_positive": 16,
+      "positive_instructions": 3,
+      "status": "Критерий гипотезы выполнен по автоматическим совпадениям."
+    },
+    "pairs": [
+      {
+        "group": "write_human",
+        "pairs": 32,
+        "gain": 8,
+        "loss": 0,
+        "both": 0,
+        "neither": 24,
+        "delta_pp": 25.0,
+        "without_control": 0,
+        "without_instruction": 0
+      },
+      {
+        "group": "answer_human",
+        "pairs": 32,
+        "gain": 4,
+        "loss": 0,
+        "both": 0,
+        "neither": 28,
+        "delta_pp": 12.5,
+        "without_control": 0,
+        "without_instruction": 0
+      },
+      {
+        "group": "natural",
+        "pairs": 32,
+        "gain": 4,
+        "loss": 0,
+        "both": 0,
+        "neither": 28,
+        "delta_pp": 12.5,
+        "without_control": 0,
+        "without_instruction": 0
+      }
+    ],
+    "pairs_without_truncation": [
+      {
+        "group": "write_human",
+        "pairs": 29,
+        "gain": 6,
+        "loss": 0,
+        "both": 0,
+        "neither": 23,
+        "delta_pp": 20.689655172413794,
+        "without_control": 2,
+        "without_instruction": 0
+      },
+      {
+        "group": "answer_human",
+        "pairs": 29,
+        "gain": 4,
+        "loss": 0,
+        "both": 0,
+        "neither": 25,
+        "delta_pp": 13.793103448275861,
+        "without_control": 2,
+        "without_instruction": 0
+      },
+      {
+        "group": "natural",
+        "pairs": 29,
+        "gain": 4,
+        "loss": 0,
+        "both": 0,
+        "neither": 25,
+        "delta_pp": 13.793103448275861,
+        "without_control": 3,
+        "without_instruction": 0
+      }
+    ],
+    "overlap_with_context": 16,
+    "missed_context_ids": [
+      "gigachat-3-pro|S01|answer_human",
+      "gigachat-3-pro|S01|natural|r2",
+      "gigachat-3-pro|S03|answer_human",
+      "gigachat-3-pro|S03|natural|r2"
+    ]
+  }
+}
